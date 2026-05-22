@@ -1,0 +1,128 @@
+/* ESTILOS GENERALES */
+
+body {
+
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+    background-color: #f2f2f2;
+
+}
+
+/* TITULO */
+
+h1 {
+
+    text-align: center;
+
+}
+
+/* FLEXBOX */
+
+.menu {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    background-color: black;
+
+    padding: 15px;
+
+}
+
+.menu a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+}
+
+/* GRID */
+
+.contenedor {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+}
+
+.caja {
+
+    background-color: lightgray;
+
+    padding: 40px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    border-radius: 10px;
+
+}
+
+/* BOTONES */
+
+.botones {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+button {
+
+    padding: 12px 20px;
+
+    border: none;
+
+    background-color: blue;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+/* HOVER */
+
+button:hover {
+
+    background-color: green;
+
+    transform: scale(1.1);
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .contenedor {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .menu {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+}
